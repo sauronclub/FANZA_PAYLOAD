@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "2155",
-  "content-type": "application/json",
-  "cookie": "i3_ab=40f51c64-83fb-4b2a-ab67-785bb22d48ab; rieSh3Ee_ga=GA1.1.1954659064.1796427635; _gcl_au=1.1.1468968933.1796427635; age_check_done=1; FPID=FPID2.3.0zdc5W9kJ5%2FK0yl%2BGI7twjsJ77zr95V2OKQ8SJ1AGdU%3D.1796427635; FPAU=1.3.750634426.1796427635; FPLC=ui5FZCPsg34uuTIPkrKnt43JEHiS%2BgxuZPfpTYY2EtlwM9HJsTHr%2FUBBt7Q4V7DeJZWtdubcV5zQAMAIvLl3PtQ3%2FxNeE5MPTf6Ji9iT4YoyZJNNR4y2a0X6gmwbjg%3D%3D; FPGSID=1.1796427635.1796427635.G-KQYE0DE5JW.nfPaqeqa_7o7qtLT7RL5XA; _twpid=tw.1796427636076.610427590246438971; _twsid=1796427636076-242001421.1.1796427636093; snexid_r=2012d34b-af4a-4574-828d-1078fa102866; _yjsu_yjad=1796427636.bfce6c90-16de-419d-9b8c-63e280aac1ea; ckcy=2; is_intarnal=false; deviceIdentify=we02HluyiDjYe0Mj5KX2CvJ0l9FQ45; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1796427634$o1$g1$t1796427649$j45$l0$h28106129",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
+  "sec-ch-ua-platform": "\"Windows\"",
   "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
   "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
   "sec-ch-ua-mobile": "?0",
-  "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
