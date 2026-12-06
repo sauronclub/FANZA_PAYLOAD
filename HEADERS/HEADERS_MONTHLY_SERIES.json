@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "1224",
-  "content-type": "application/json",
-  "cookie": "i3_ab=42a800fc-c59e-46ba-b865-83a84b3052c5; rieSh3Ee_ga=GA1.1.1033049711.1796511397; age_check_done=1; _gcl_au=1.1.419434357.1796511397; FPID=FPID2.3.7gKDUJAa3IhFKvTrno5Kia8Gt3T8rjl%2FbMt%2FwBmvkIc%3D.1796511397; FPLC=GJnhjUA1w8WHGzUMYz1xMxWcJHI3LhDVouRFOAYs1n4GYRoi%2B%2BJlIfOkbfxAUvLrKcrrILmBjD%2BsA7nbLk%2F1CK40QN9e379i13AIsCP1rgDhNOa6HnfsI6pAXbfSRQ%3D%3D; FPAU=1.3.677269809.1796511398; FPGSID=1.1796511397.1796511397.G-KQYE0DE5JW.E_L38VOEHzhNy1ILpSfkjg; _twpid=tw.1796511397904.704573896151898839; _twsid=1796511397904-574884592.1.1796511397914; snexid_r=5b1cd981-adb2-477e-886e-9395dbfb8904; _yjsu_yjad=1796511398.554572de-454f-4f91-a604-92e9b57eb61d; ckcy=2; is_intarnal=false; deviceIdentify=Vpb0ort89alhczF7qpLVvaBOIrkhkl; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1796511397$o1$g1$t1796511407$j50$l0$h914474345",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
+  "sec-ch-ua-platform": "\"Windows\"",
   "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
   "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
   "sec-ch-ua-mobile": "?0",
-  "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
