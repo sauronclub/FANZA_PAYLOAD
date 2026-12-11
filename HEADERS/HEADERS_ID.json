@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "6899",
-  "content-type": "application/json",
-  "cookie": "i3_ab=1d7afbe8-6e46-45bc-b8e3-d6a5cf77f394; _gcl_au=1.1.1107463699.1796884642; age_check_done=1; rieSh3Ee_ga=GA1.1.1461061899.1796884642; FPID=FPID2.3.DPaSCtRj9b9Vd8Vwj%2F61o15G09ywXznNvcWlrWM0COc%3D.1796884642; FPAU=1.1.1107463699.1796884642; FPLC=gzkoRFwt0kPZOlPuaTM3Wl8k0XKyUVbE1XG3KCnj53dW%2F9k780bylrCDZEIn8GQph3UbEfq0809yMP%2FSr9kb7HoHMm%2BZeeFHF5OV1d5hQCELJ3Dmal%2FX5sJvWkHV9w%3D%3D; FPGSID=1.1796884642.1796884642.G-KQYE0DE5JW.tbodec-nvlX0E-S4GUiu3A; snexid_r=38dafc60-e729-4368-a724-95156cb258c8; _twpid=tw.1796884642945.804315858820056709; _twsid=1796884642945-150526773.1.1796884642957; _yjsu_yjad=1796884643.9d05ef72-feb1-48c4-9f61-19ea4c0eeaad; ckcy=2; is_intarnal=false; deviceIdentify=dDgTd3DttXPF34Idq01hA9GM8CDnFv; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1796884642$o1$g1$t1796884661$j41$l0$h1567745799",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
-  "referer": "https://video.dmm.co.jp/",
-  "sec-ch-ua": "\"HeadlessChrome\";v=\"159\", \"Not/A)Brand\";v=\"8\", \"Chromium\";v=\"159\"",
-  "sec-ch-ua-mobile": "?0",
   "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
+  "sec-ch-ua": "\"Chromium\";v=\"160\", \"HeadlessChrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
+  "sec-ch-ua-mobile": "?0",
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
