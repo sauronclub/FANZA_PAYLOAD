@@ -1,11 +1,19 @@
 {
-  "sec-ch-ua-platform": "\"Windows\"",
-  "referer": "https://video.dmm.co.jp/",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "accept-encoding": "gzip, deflate, br, zstd",
   "accept-language": "ja-JP",
+  "content-length": "2122",
+  "content-type": "application/json",
+  "cookie": "i3_ab=53cb2523-5563-48a2-b649-fe9e79d95bdc; rieSh3Ee_ga=GA1.1.452195667.1797144471; _gcl_au=1.1.1140391119.1797144471; age_check_done=1; FPID=FPID2.3.HIzbDP6jDHd1Fh61A%2BYTeJ6IYHWJd4DzturJDu7wFyY%3D.1797144471; FPAU=1.3.1892662328.1797144471; FPLC=%2FWTbK1Seanke8eeukOYtf0xHaigzr3bRcLHN633BTowPhHAY44C5zLAXPn6EPjTpltSPulfcGdaxxR2a5pR13NNBo1ZNVU1wM4o3YFxPi1cCr%2B46H7e8Ak5r%2FbMBDA%3D%3D; FPGSID=1.1797144471.1797144471.G-KQYE0DE5JW.G4HALsg3oiRxkzHOHe6BbA; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1797144470$o1$g0$t1797144472$j58$l0$h1086162477",
+  "fanza-device": "BROWSER",
+  "origin": "https://video.dmm.co.jp",
+  "priority": "u=1, i",
+  "referer": "https://video.dmm.co.jp/",
   "sec-ch-ua": "\"Chromium\";v=\"160\", \"HeadlessChrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
   "sec-ch-ua-mobile": "?0",
-  "fanza-device": "BROWSER",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "content-type": "application/json"
+  "sec-ch-ua-platform": "\"Windows\"",
+  "sec-fetch-dest": "empty",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-site": "same-site",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
