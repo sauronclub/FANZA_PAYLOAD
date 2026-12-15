@@ -1,11 +1,19 @@
 {
-  "sec-ch-ua-platform": "\"Windows\"",
-  "referer": "https://video.dmm.co.jp/",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "accept-encoding": "gzip, deflate, br, zstd",
   "accept-language": "ja-JP",
+  "content-length": "1101",
+  "content-type": "application/json",
+  "cookie": "i3_ab=990391b7-31d9-42ce-811f-e6426eec33c1; rieSh3Ee_ga=GA1.1.97895893.1797340391; _gcl_au=1.1.400300895.1797340391; age_check_done=1; FPID=FPID2.3.Qdn7HharU1WWdVkIA7ijvC8d6BtPoP%2B184t4tlKBFJg%3D.1797340391; FPAU=1.3.1165676911.1797340392; FPLC=XQM3xqoGlrGfWiLbUn25ad3xeJnf5GM7qmfJX32Qno%2BYfVbjFYZztSBZ6fQYk4g1JBqy7UVXtZLTMoCk1A2dgLr4LjAPY8JQCvOG6VBNpa8ReSqUgaPp02zsqLqOHA%3D%3D; FPGSID=1.1797340391.1797340391.G-KQYE0DE5JW.hDBO2aosXZORg3hVt-W5Og; _twpid=tw.1797340393122.619975396625946770; _twsid=1797340393123-737317403.1.1797340393143; snexid_r=32eeb9dd-4eec-48b5-8b7e-4566929bf7a5; _yjsu_yjad=1797340393.05403939-fd11-4e2d-90dd-d15854ac63fc; cds_deliver_id=6453bc3c-be15-4c2e-987d-0dbdb5535ec5; _im_vid=01M9WXBW842PXPEEDN3VESXG11; ckcy=2; is_intarnal=false; deviceIdentify=q4sIYa4XmrfL2GkVaQBHSKrfm0OIC0; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1797340391$o1$g1$t1797340401$j50$l0$h2081095829",
+  "fanza-device": "BROWSER",
+  "origin": "https://video.dmm.co.jp",
+  "priority": "u=1, i",
+  "referer": "https://video.dmm.co.jp/",
   "sec-ch-ua": "\"Chromium\";v=\"160\", \"HeadlessChrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
   "sec-ch-ua-mobile": "?0",
-  "fanza-device": "BROWSER",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "content-type": "application/json"
+  "sec-ch-ua-platform": "\"Windows\"",
+  "sec-fetch-dest": "empty",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-site": "same-site",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
