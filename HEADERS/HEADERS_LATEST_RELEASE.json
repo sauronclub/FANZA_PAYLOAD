@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "1877",
-  "content-type": "application/json",
-  "cookie": "i3_ab=b92fd223-5c7b-4f50-ace7-c79f29feecee; rieSh3Ee_ga=GA1.1.363720876.1797541208; _gcl_au=1.1.1547932844.1797541209; age_check_done=1; FPID=FPID2.3.echy9wtShNi1T24ORxutezbD1nHbdRypQUJN9u0wUas%3D.1797541208; FPAU=1.3.1682212809.1797541209; FPLC=ARpKvwjilgV6%2FpG7YSKGThJ%2BLTPX7DTJ1Ih806EMfikwuUoOMO0MoG11g%2B5YpChOqbxqTnQ3b6V%2BE%2FWgYE%2Fy%2BIz3DMuFFi%2B9%2BKcwUYrgX6zSWDvDlx%2Fb1b4c6g0ZAQ%3D%3D; FPGSID=1.1797541209.1797541209.G-KQYE0DE5JW.7xqsmpKaT30rAXyTbmZF8w; ckcy=2; is_intarnal=false; deviceIdentify=XfGBgwRPgnm9Fp7KqgUJpyrH7kSB1U; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1797541208$o1$g1$t1797541232$j36$l0$h843071040",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
-  "referer": "https://video.dmm.co.jp/",
-  "sec-ch-ua": "\"Chromium\";v=\"160\", \"HeadlessChrome\";v=\"160\", \"Not)A;Brand\";v=\"99\"",
-  "sec-ch-ua-mobile": "?0",
   "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
+  "sec-ch-ua": "\"HeadlessChrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
+  "sec-ch-ua-mobile": "?0",
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
