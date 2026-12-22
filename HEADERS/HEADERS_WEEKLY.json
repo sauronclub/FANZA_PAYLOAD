@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "2124",
-  "content-type": "application/json",
-  "cookie": "i3_ab=3d9fd954-0089-4cd2-a7a0-702a4edd4633; rieSh3Ee_ga=GA1.1.1109230539.1797895750; _gcl_au=1.1.1514210341.1797895750; age_check_done=1; FPID=FPID2.3.LN0tg3mUKnxQN81TNUybW%2BxmxyciujfOofUkBaPWcJI%3D.1797895750; FPLC=OgisuAwwypI0fZwVaxs0YXTxFIwz%2FOko%2FjVe4fnaekz8lUuboIJp62ixsHIJZQotLtsiVoBfaxXCYH2Aaj%2FtNT5oJUDMna4FDDAxAnfcYsJ0CgQIPhHnSkaGznDQ5Q%3D%3D; FPAU=1.3.526081182.1797895750; FPGSID=1.1797895750.1797895750.G-KQYE0DE5JW.Tlc93eeBSZNXA8klJ6MhUg; _yjsu_yjad=1797895750.a4133e68-f49f-479b-8d9b-7f8f2db34e6c; _twpid=tw.1797895751113.217043238995839968; snexid_r=47c25cf5-40bc-4548-b011-a1d09fb8cf52; _im_vid=01MADF024D0MS0JW25JFP7CVM7; ckcy=2; _twsid=1797895751113-309491767.1.1797895752403; is_intarnal=false; deviceIdentify=GTroxqbBJLKLuCel0X2a1BCMKwSo9N; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1797895749$o1$g1$t1797895754$j55$l0$h1283715768",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
+  "sec-ch-ua-platform": "\"Windows\"",
   "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
   "sec-ch-ua": "\"HeadlessChrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
   "sec-ch-ua-mobile": "?0",
-  "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
