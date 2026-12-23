@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "2144",
-  "content-type": "application/json",
-  "cookie": "i3_ab=e23458e9-54ba-4018-9593-339eed8d28b2; age_check_done=1; rieSh3Ee_ga=GA1.1.1679669207.1797976210; FPID=FPID2.3.vQWNwkD4fGaxZWzqMWCJWDY1DjJX1GvcA1D2Du5kb8U%3D.1797976210; FPAU=1.3.1168159736.1797976210; FPLC=3D%2B5Q17LkhHfdXNrTsBTUxyVLQ44b7ohwVStVwLPADLwkoIymY4iSPyLJEkMzmEDU1c6NKZ0CYwGbxSeu8da6w7esURzahUF2v5BU06mphokN1pR59rYx4Ck2NMGFg%3D%3D; _gcl_au=1.1.1616164780.1797976211; snexid_r=35b3ad74-cfdf-42db-b1a5-4e4a0e699859; _twpid=tw.1797976211172.942465466359201449; _yjsu_yjad=1797976211.0feebef6-bd91-4750-a5d5-26023513aa07; _im_vid=01MAFVQGERPPBB8MP1M01G6F0J; cds_deliver_id=29bc5be1-a9f9-46c6-b9d7-c80a3994c1a0; ckcy=2; is_intarnal=false; deviceIdentify=Q5bCWoNuBbo8r8sOqRCunobWUnmzn4; _twsid=1797976211172-686575293.1.1797976418773; FPGSID=1.1797976210.1797976486.G-KQYE0DE5JW.zNm5AMLTO3OwftpfluKSsQ; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1797976210$o1$g1$t1797976554$j54$l0$h40381864",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
+  "sec-ch-ua-platform": "\"Windows\"",
   "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
   "sec-ch-ua": "\"HeadlessChrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
   "sec-ch-ua-mobile": "?0",
-  "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
