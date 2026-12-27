@@ -1,19 +1,11 @@
 {
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "accept-encoding": "gzip, deflate, br, zstd",
-  "accept-language": "ja-JP",
-  "content-length": "2144",
-  "content-type": "application/json",
-  "cookie": "i3_ab=fbb1c835-8d90-43db-af02-e559208519dd; rieSh3Ee_ga=GA1.1.1177281794.1798317626; _gcl_au=1.1.1997432034.1798317626; age_check_done=1; FPID=FPID2.3.04aPn4dIZnudlOxwLIbob0xvrhtKsrY40VA%2FVtOu6SY%3D.1798317626; FPAU=1.3.1112934428.1798317626; FPLC=YTB8dizweyMHCaA7ktuNMsCBACs5q7%2Bhk%2FT7meV5PCZ6jcOjFOH0JNc5WED3Chneet6OQ7YT%2BFcmt2eGlmTXVknBIZhcXjCzGg9GQ58BQqbNomfz%2FhQfUfcU0pXVng%3D%3D; FPGSID=1.1798317626.1798317626.G-KQYE0DE5JW.TiJ-DpngyEwWvtodz4wcSA; _yjsu_yjad=1798317627.bfb9e579-42e8-414e-975c-3b5ecef597ff; _twpid=tw.1798317628157.167065494677606950; _twsid=1798317628157-852097440.1.1798317628180; snexid_r=2b6ace49-6681-4c10-93e6-4319df1c8b01; ckcy=2; is_intarnal=false; deviceIdentify=lFVGfGMIciOvG1o3AHYZK1eoDVNNMd; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1798317626$o1$g1$t1798317643$j43$l0$h905411491",
-  "fanza-device": "BROWSER",
-  "origin": "https://video.dmm.co.jp",
-  "priority": "u=1, i",
+  "sec-ch-ua-platform": "\"Windows\"",
   "referer": "https://video.dmm.co.jp/",
+  "accept-language": "ja-JP",
   "sec-ch-ua": "\"HeadlessChrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
   "sec-ch-ua-mobile": "?0",
-  "sec-ch-ua-platform": "\"Windows\"",
-  "sec-fetch-dest": "empty",
-  "sec-fetch-mode": "cors",
-  "sec-fetch-site": "same-site",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  "fanza-device": "BROWSER",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "content-type": "application/json"
 }
