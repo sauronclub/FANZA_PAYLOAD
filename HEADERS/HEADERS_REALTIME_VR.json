@@ -1,11 +1,19 @@
 {
-  "sec-ch-ua-platform": "\"Windows\"",
-  "referer": "https://video.dmm.co.jp/",
+  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
+  "accept-encoding": "gzip, deflate, br, zstd",
   "accept-language": "ja-JP",
+  "content-length": "2144",
+  "content-type": "application/json",
+  "cookie": "i3_ab=a3f140df-b035-4b60-8f74-332424a34e5a; rieSh3Ee_ga=GA1.1.1875857006.1798756260; _gcl_au=1.1.1754436172.1798756260; FPID=FPID2.3.RRPA8QaVjpCysnjF2AdmrlEjLUY9EjDVsZtaVbBcVis%3D.1798756260; age_check_done=1; FPLC=uFYDm5vklu5pb6%2FcVRaxcpNwSI4G21j8jLvt0aJneK22%2FuZrMHdLTJPZFi5O1v4AGntiWJz6GUNLYsaudT5w4iyyXH%2FDJt737yH%2Bi%2ByQwkhcx86XI79ievLsPyplCg%3D%3D; FPAU=1.3.1392776297.1798756261; _twpid=tw.1798756261514.601808123243196527; _twsid=1798756261514-152918844.1.1798756261541; _yjsu_yjad=1798756261.acc22867-5ebe-4942-a639-bc11a8ce1c5c; snexid_r=a15f6c1b-bf80-4181-ade9-215e3536b8ef; ckcy=2; is_intarnal=false; deviceIdentify=dGjlXDuWLSo1cQzockxGhD7fkgq2bF; FPGSID=1.1798756260.1798756535.G-KQYE0DE5JW.B6_AYZkTI-AiIodFF-hHqg; rieSh3Ee_ga_KQYE0DE5JW=GS2.1.s1798756260$o1$g1$t1798756538$j52$l0$h1835642607",
+  "fanza-device": "BROWSER",
+  "origin": "https://video.dmm.co.jp",
+  "priority": "u=1, i",
+  "referer": "https://video.dmm.co.jp/",
   "sec-ch-ua": "\"HeadlessChrome\";v=\"161\", \"Chromium\";v=\"161\", \"Not;A=Brand\";v=\"24\"",
   "sec-ch-ua-mobile": "?0",
-  "fanza-device": "BROWSER",
-  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
-  "accept": "application/graphql-response+json, application/graphql+json, application/json, text/event-stream, multipart/mixed",
-  "content-type": "application/json"
+  "sec-ch-ua-platform": "\"Windows\"",
+  "sec-fetch-dest": "empty",
+  "sec-fetch-mode": "cors",
+  "sec-fetch-site": "same-site",
+  "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
 }
